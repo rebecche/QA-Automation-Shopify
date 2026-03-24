@@ -1,3 +1,51 @@
+*Read this in [Português](#-framework-de-automação-de-qa---e-commerce)*
+
+# 🛒 QA Automation Framework - E-commerce
+
+This project is an automated testing ecosystem developed using **Python** and **Selenium**. The primary objective is to demonstrate the application of software engineering best practices within **Quality Assurance (QA)** processes.
+
+## Technical Context & Decision Making
+
+Initially, I started testing within **Salesforce** and **Google Maps** environments. However, I identified that these platforms utilize complex dynamic rendering technologies (such as Shadow DOM and Canvas), which hinder the maintenance of stable selectors within an agile study scope.
+
+To demonstrate fluency in **Selenium WebDriver** and **Page Object** concepts, I chose to build this robust framework in an e-commerce environment (**Sauce Demo**). The focus shifted from simple interaction to creating a resilient system featuring:
+* **Exception Handling:** Runtime error recovery.
+* **Log Capture (Audit Trail):** Full traceability for every execution step.
+* **Data Persistence:** Exporting results to CSV via Pandas for management analysis.
+
+## Features
+
+* **Persistent Login:** Authentication simulating human behavior to prevent automated blocks.
+* **End-to-End Flow:** Navigation through sidebar, catalog, adding to cart, and checkout.
+* **Dynamic Reporting:** Automatic log generation with timestamps, status, and technical observations.
+* **Visual Evidence:** Automatic screenshot capture in case of critical failures.
+
+## Technologies & Dependencies
+
+* **Language:** Python 3.14+
+* **Framework:** Selenium WebDriver
+* **Data Analysis:** Pandas
+* **Drivers:** `chromedriver` (Included in the root directory).
+  * **Compatibility Note:** The included driver was compiled specifically for **macOS (Apple Silicon - ARM64 architecture)**, as the project was developed on a **MacBook Air M4**.
+  * *To run on Windows or Intel-based Macs, the binary must be replaced with the driver corresponding to your browser version.*
+
+## Development Methodology
+
+This project was developed using an **AI-Assisted Development** approach. I utilized Artificial Intelligence tools for:
+* **Logic Refinement:** Optimization of `try/except` blocks and session state management.
+* **Code Review:** Validation of best practices and optimization of CSS/XPath selectors.
+* **Documentation:** Assistance in structuring this README and audit logs.
+
+This choice allowed me to learn significantly faster than by only reading static documentation. It also enabled me to focus on **system architecture** and **business problem solving** (such as session persistence), ensuring a more agile and robust delivery.
+
+## Getting Started
+
+1. **Setup:** Run the configuration script to ensure all necessary libraries are installed:
+   ```bash
+   python setup_env.py
+   
+---
+
 # 🛒 Framework de Automação de QA - E-commerce
 
 Este projeto consiste em um ecossistema de testes automatizados desenvolvido em **Python** e **Selenium**. O objetivo principal é demonstrar a aplicação de boas práticas de engenharia de software em processos de **Quality Assurance (QA)**.
